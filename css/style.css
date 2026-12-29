@@ -1,0 +1,479 @@
+	html {
+		scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+		scroll-padding-top: 40px; /* Matches the height of your fixed .navigation bar */
+	}
+
+	.container {
+		width: 100vw; /* makes sure that the "container" div is stretched to the left and right edges of our web browser */
+		height: auto;
+	}
+
+	section {
+		position: relative; /* This is needed so that all of our CSS positionings will work within all of our sections */
+	}
+
+	/* Typography */
+
+	/* For Headers/Titles */
+	h1 {
+		font-size: 140px;
+		font-family: "Black Han Sans";
+		color: white;
+		position: absolute;
+		left: 65%;
+		top: 58%;
+		transform: translate(-50%,-65%);
+		z-index: 4;
+		text-align: left;
+	}
+
+	.home h1 {
+		animation: fadeIn 2s ease-in-out;
+	}
+	@keyframes fadeIn {
+		from {
+			opacity: 0;
+		}
+		to {
+			opacity: 1;
+		}
+	}
+
+	/* For Subheaders */
+	h2 {
+		font-family: "BBH Bartle";
+		font-size: 60px;
+		color: white;
+		position: absolute;
+		left: 50%;
+		transform: translateX(-50%); /* translateX only moves the object horizontally */
+		top: 32px;
+	}
+
+	/* For Captions */
+	h4 {
+		font-family: "BBH Bartle";
+		font-size: 20px;
+		color: white;
+		position: absolute;
+		left: 50%;
+		transform: translateX(-50%);
+		bottom: 40px;
+		z-index: 6;
+	}
+
+	/* Navigation Bar */
+	.navigation {
+		width: 100vw;
+		top: 30px;
+		height: 40px;
+		left: 55%;
+		position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
+		z-index: 5;
+		border-top: 5px solid white;
+		padding-top: 12px;/* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
+	}
+
+	ul {
+		list-style: none; /* this removes bullet points on our "list" */
+		margin-top: 10px;
+		margin-left: 20px;
+		margin-right: 20px;
+		display: flex;
+		gap: 25px;
+	}
+
+	li {
+		color: white;
+		text-decoration: none;
+		font-size: 40px;
+		font-family: "BBH Bogle";
+		float: right; /* makes all of our links on the right side of the nav bar */
+		margin-left: 20px; /* gives 20px of spacing between each text link */
+	}
+
+	a {
+		color: white;
+		text-decoration: none; /* removes the underline and blue color of our text links */
+	}
+
+	.date {
+		position: absolute;
+		left: 45%;
+		bottom: 10%;
+		z-index: 6;
+		color: white;
+		text-align: left;
+	}
+
+	.date h4 {
+		font-family: "BBH Bartle";
+		font-size: 24px;
+		margin-bottom: 8px;
+	}
+
+	.date p {
+		font-size: 24px;
+		font-family: "BBH Bartle";
+		margin-bottom: 8px;
+	}
+	/* Home Page CSS */
+
+	.home { /* this is the hero image area */
+		width: 100%; /* makes sure that this section stretches to the entire width of the web browser */
+		min-height: 100vh; /* same idea but for the vertical height of the web browser */
+		position: relative;
+		background: url("../images/background.png") no-repeat center;
+		background-size: cover;
+	}
+
+	.home video {
+		width: 70%;
+		height: 85%;
+		position: absolute;
+		left: 2%;
+		top: 10%;
+		object-fit: cover;
+		z-index: 3;
+	}
+
+	.tights-left {
+		width: 15%;
+		height: 100%;
+		position: absolute;
+		left: 0;
+		top: 0;
+		object-fit: cover;
+		z-index: 1;
+		opacity: 0.45;
+	}
+
+	.tights-right {
+		width: 15%;
+		height: 100%;
+		position: absolute;
+		right: 0;
+		top: 0;
+		object-fit: cover;
+		z-index: 1;
+		opacity: 0.45;
+	}
+
+	.one {
+		width: 100%;
+		min-height: 100vh;
+		position: relative;
+		background: url("../images/background.png") center center / cover no-repeat;
+		color: white;
+		overflow: hidden;
+		padding-top: 130px;
+	}
+
+	.one h2 {
+		font-family: "BBH Bartle";
+		font-size: 65px;
+		text-align: center;
+		position: relative;
+		z-index: 5;
+		margin-bottom: 10px;
+		line-height: 1.1;
+		margin-bottom: 15px;
+
+	}
+
+	.lineup-date {
+		text-align: center;
+		font-size: 18px;
+		font-family: "Oswald", sans-serif;
+		margin-bottom: 65px;
+		position: relative;
+		z-index: 5;
+		position: relative;
+		margin-top: 40px;
+		margin-bottom: 60px;
+	}
+
+	.lineup {
+		display: flex;
+		justify-content: space-around;
+		align-items: stretch;
+		gap: 15px;
+		width: 64%;
+		max-width: 1100px;
+		margin: 0 auto;
+		position: relative;
+		z-index: 5;
+	}
+
+	.day {
+		flex: 1;
+		text-align: center;
+		padding: 20px 8px;
+		border-right: 2px solid white;
+	}
+
+	.day:last-child {
+		border-right: none;
+	}
+
+	.day h3 {
+		font-family: "Black Han Sans";
+		color: red;
+		font-size: 28px;
+		margin-bottom: 35px;
+		font-weight: bold;
+		line-height: 1.4;
+		white-space: nowrap;
+	}
+
+	.day h4 {
+		font-family: "Oswald", sans-serif;
+		font-size: 21px;
+		font-weight: bold;
+		color: white;
+		text-align: center;
+		margin-bottom: 35px;
+		margin-top: 0px;
+		position: relative;
+		line-height: 1.4;
+		white-space: nowrap;
+	}
+
+	.day p {
+		font-family: "Oswald", sans-serif;
+		font-size: 21px;
+		color: white;
+		text-align: center;
+		margin-bottom: 20px;
+		letter-spacing: 1px;
+		line-height: 1.4;
+	}
+
+	.photo-collage {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		z-index: 2;
+		pointer-events: none;
+	}
+
+	.photo-collage img {
+		position: absolute;
+		width: 180px;
+		height: 230px;
+		object-fit: cover;
+		filter: grayscale(100%);
+		border: 3px solid white;
+		box-shadow: 4px 4px 10px black;
+	}
+
+	.photo-one {
+		top: 20%;
+		left: 3%;
+		transform: rotate(-8deg);
+		z-index: 5;
+	}
+
+	.photo-two {
+		top: 55%;
+		left: 12%;
+		transform: rotate(6deg);
+		z-index: 2;
+	}
+
+	.photo-three {
+		top: 18%;
+		right: 4%;
+		transform: rotate(7deg);
+		z-index: 2;
+	}
+
+	.photo-four {
+		top: 58%;
+		right: 13%;
+		transform: rotate(-6deg);
+		z-index: 2;
+	}
+
+	.two {
+		width: 100%; /* makes sure that this section stretches to the entire width of the web browser */
+		min-height: 100vh; /* same idea but for the vertical height of the web browser */
+		position: relative;
+		background: url("../images/background.png") no-repeat center;
+		background-size: cover;
+		overflow: hidden;
+	}
+
+	.two .experience-content {
+		position: relative;
+		z-index: 2;
+	}
+
+	.two h2 {
+		font-size: 65px;
+		text-align: center;
+		font-family: "BBH Bartle";
+		margin-top: 50px;
+		margin-bottom: 35px;
+	}
+
+	.experience-content {
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+		position: relative;
+		gap: 35px;
+		padding: 20px 70px;
+		top: 300px;
+	}
+
+	.experience-main,
+	.experience-side,
+	.experience-bottom {
+		width: 33%;
+		margin-top: 0;
+	}
+
+	.experience-main {
+		transform: rotate(-2deg);
+	}
+
+	.experience-side {
+		transform: rotate(1deg);
+	}
+
+	.experience-bottom {
+		transform: rotate(-1deg);
+	}
+
+	.experience-img {
+		width: 100%;
+		height: 300px;
+		object-fit: cover;
+		filter: grayscale(100%) contrast(125%);
+		border: 3px solid white;
+		box-shadow: 5px 5px 12px black;
+		clip-path: none;
+	}
+
+	.experience-content h3 {
+		font-family: "Black Han Sans";
+		font-size: 27px;
+		color: white;
+		margin-top: 18px;
+		text-transform: uppercase;
+	}
+
+	.experience-content p {
+		font-family: "Oswald", sans-serif;
+		font-size: 18px;
+		color: white;
+		line-height: 1.5;
+		margin-top: 10px;
+	}
+
+	.three {
+		width: 100%; /* makes sure that this section stretches to the entire width of the web browser */
+		min-height: 100vh; /* same idea but for the vertical height of the web browser */
+		position: relative;
+		background: url("../images/background.png") no-repeat center;
+		background-size: cover;
+		overflow: hidden;
+		color: white;
+		padding-top: 100px;
+	}
+
+	.three h2 {
+		font-family: "BBH Bartle";
+		font-size: 75px;
+		text-align: center;
+		position: relative;
+		margin-bottom: 180px;
+		z-index: 3;
+	}
+
+	.info-content {
+		display: flex;
+		justify-content: center;
+		flex-wrap: wrap;
+		gap: 45px;
+		width: 82%;
+		margin: 0 auto;
+		position: relative;
+		z-index: 3;
+	}
+
+	.info-block {
+	    width: 40%;
+		text-align: center;
+		padding: 35px;
+		border: 1px solid white;
+		background: rgba(0, 0, 0, 0.65);
+	}
+
+	.info-block h3 {
+		color: red;
+		font-size: 40px;
+		margin-bottom: 20px;
+		font-family: "Black Han Sans";
+	}
+
+	.info-block p {
+		font-family: "Oswald", sans-serif;
+		font-size: 30px;
+		color: white;
+		line-height: 1.6;
+		margin-bottom: 8px;
+
+	}
+
+	.footer {
+		width: 100%;
+		background: black;
+		color: white;
+		text-align: center;
+		padding: 45px 30px 25px;
+		border-top: 3px solid red;
+		position: relative;
+	}
+
+	.footer h2 {
+		font-family: "BBH Bartle";
+		font-size: 35px;
+		margin-bottom: 50px;
+		line-height: 1.3;
+		position: relative;
+	}
+
+	.footer p {
+		font-family: "Oswald", sans-serif;
+		font-size: 17px;
+		margin-bottom: 8px;
+	}
+
+	.footer-nav {
+		display: flex;
+		justify-content: center;
+		gap: 45px;
+		margin: 35px 0;
+	}
+
+	.footer-nav a {
+		color: white;
+		text-decoration: none;
+		font-size: 18px;
+		font-family: "Oswald", sans-serif;
+	}
+
+	.footer-nav a:hover {
+		color: red;
+	}
+
+	.footer .copyright {
+		font-size: 13px;
+		color: gray;
+		margin-top: 25px;
+	}
+

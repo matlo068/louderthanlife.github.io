@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&display=swap" rel="stylesheet">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+
+
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	
+		<title>Louder Than Life</title>
+	
+	</head>
+
+	<body>
+
+		<!-- It is almost always a good idea to have a large div wrap out the entire contents of your html body. In this example, that div is "container" This will make placement of other HTML elements easier. -->
+
+		<div class="container">
+
+			 <!-- Navigation Bar  -->
+
+			  <!-- In order to build our nav bar, use lists. <ul> is basically the container of the list and <li> is a single element in the list.
+
+			  To insert a link in the nav bar, simply put an anchor tag <a> inside a <li>. 
+
+			  For the link's href, we use id's which is another CSS selector (ID uses "#" as opposed to a class's ".". This makes sure that clicking on a link will automatically sroll down to a specific section.
+
+			  Finally, notice how our HTML is divided used <section> instead of <div>.-->
+
+			<section class="navigation">
+				<ul>
+					<li><a href="#">HOME</a></li>
+					<li><a href="#">LINEUP</a></li>
+					<li><a href="#">EXPERINCES</a></li>
+					<li><a href="#">INFO</a></li>
+				</ul>
+			</section>
+
+			 <!-- Hero Image  -->
+			<section class="home" id="home">
+				<h1>LOUDER<br>THAN<br>LIFE</h1>
+				<video autoplay muted loop>
+					<source src="images/home.mp4" type="video/mp4">
+				</video>
+				<img src="images/tights.jpeg" class="tights-left">
+				<img src="images/tights.jpeg" class="tights-right">
+
+				<div class="date">
+					<h4>SEPTEMBER 17–20</h4>
+					<p>LOUISVILLE, KY</p>
+				</div>
+
+			</section>
+
+			<section class="one" id="one">
+
+				<h2>LINEUP</h2>
+				<p class="lineup-date">SEPTEMBER 17–20, 2026</p>
+
+				<div class="photo-collage">
+					<img src="images/concert1.jpg" class="photo-one">
+					<img src="images/concert2.jpg" class="photo-two">
+					<img src="images/concert3.jpg" class="photo-three">
+					<img src="images/concert4.jpg" class="photo-four">
+				</div>
+
+				<div class="lineup">
+
+					<div class="day">
+						<h3>THURSDAY</h3>
+						<h4>IRON MAIDEN</h4>
+						<p>PANTERA</p>
+						<p>MEGADETH</p>
+					</div>
+
+					<div class="day">
+						<h3>FRIDAY</h3>
+						<h4>MY CHEMICAL ROMANCE</h4>
+						<p>PIERCE THE VEIL</p>
+						<p>A DAY TO REMEMBER</p>
+					</div>
+
+					<div class="day">
+						<h3>SATURDAY</h3>
+						<h4>LIMP BIZKIT</h4>
+						<p>PAPA ROACH</p>
+						<p>SUBLIME</p>
+					</div>
+
+					<div class="day">
+						<h3>SUNDAY</h3>
+						<h4>TOOL</h4>
+						<p>GOJIRA</p>
+						<p>DANNY ELFMAN</p>
+					</div>
+
+				</div>
+
+				<img src="images/tights.jpeg" class="tights-left">
+				<img src="images/tights.jpeg" class="tights-right">
+
+			</section>
+
+			 <!-- Second Section  -->
+			<section class="two" id="two">
+				<h2>EXPERIENCES</h2>
+
+				<div class="experience-content">
+
+					<div class="experience-main">
+						<img src="images/experience1.jpg" class="experience-img">
+						<h3>MORE THAN MUSIC</h3>
+						<p>Louder Than Life is more than a lineup of incredible bands. It's an opportunity
+						to explore, connect, and create unforgettable memories. From the atmosphere and
+						excitement to the experiences waiting around every corner.</p>
+					</div>
+
+					<div class="experience-side">
+						<img src="images/experience2.jpg" class="experience-img">
+						<h3>THE CROWD</h3>
+						<p>Come together with rock fans from around the world. From singing your favorite
+						songs to discovering new artists, the crowd makes every moment unforgettable.
+						Connect with fellow fans, share the energy, become part of something bigger.</p>
+					</div>
+
+					<div class="experience-bottom">
+						<img src="images/experience3.jpg" class="experience-img">
+						<h3>FOUR DAYS. ONE FESTIVAL</h3>
+						<p>Four days filled with unforgettable performances, incredible energy,
+						and a community brought together by the love of rock music. From the first
+						performance to the final.</p>
+					</div>
+
+				</div>
+
+				<img src="images/tights.jpeg" class="tights-left">
+				<img src="images/tights.jpeg" class="tights-right">
+
+			</section>
+
+			 <!-- Third Section  -->
+			<section class="three" id="three">
+				<h2>INFO</h2>
+
+				<div class="info-content">
+
+				<div class="info-block">
+					<h3>WHEN</h3>
+					<p>September 17-20, 2026</p>
+				</div>
+
+				<div class="info-block">
+					 <h3>WHERE</h3>
+				<p>Highland Festival Grounds</p>
+					<p>Louisville, Kentucky</p>
+				</div>
+
+				<div class="info-block">
+					<h3>TICKETS</h3>
+					<p>Explore festival passes and ticket options</p>
+				</div>
+
+				<div class="info-block">
+					<h3>PLAN YOUR VISIT</h3>
+					<p>Get ready for four days of rock, music, and unforgettable experiences.</p>
+				</div>
+
+				</div>
+
+				<img src="images/tights.jpeg" class="tights-left">
+				<img src="images/tights.jpeg" class="tights-right">
+			</section>
+
+			 <!-- Fifth Section  -->
+			<section class="footer" id="five">
+
+				<h2>LOUDER THAN LIFE</h2>
+
+				<p>SEPTEMBER 17-20, 2026</p>
+				<p>LOUISVILLE, KENTUCKY</p>
+
+				<div class="footer-nav">
+					<a href="index.html">HOME</a>
+					<a href="about.html">LINEUP</a>
+					<a href="contact.html">EXPERIENCES</a>
+					<a href="info.html">INFO</a>
+				</div>
+
+				<p class="copyright">
+					© 2026 LOUDER THAN LIFE. ALL RIGHTS RESERVED.
+				</p>
+				
+			</section>
+
+		</div>
+
+	</body>
+
+</html>
